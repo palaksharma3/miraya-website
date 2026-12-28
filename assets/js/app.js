@@ -245,7 +245,7 @@
   function renderFooter() {
     const el = $("[data-footer]");
     if (!el) return;
-    const socials = [["instagram", "Instagram", "https://www.instagram.com/"], ["facebook", "Facebook", "https://www.facebook.com/"], ["pinterest", "Pinterest", "https://www.pinterest.com/"], ["youtube", "YouTube", "https://www.youtube.com/"]];
+    const socials = [["instagram", "Instagram", "https://www.instagram.com/mirayaluxe2026/"], ["facebook", "Facebook", "https://www.facebook.com/"], ["pinterest", "Pinterest", "https://www.pinterest.com/"], ["youtube", "YouTube", "https://www.youtube.com/"]];
     el.innerHTML = `
       <div class="container footer__top">
         <div class="footer__brand">
@@ -271,7 +271,7 @@
           <h2 class="footer__title">Talk to us</h2>
           <div class="footer__contact">
             <a href="mailto:care@miraya.in">care@miraya.in</a>
-            <a href="tel:+919876543210">+91 98765 43210</a>
+            <a href="tel:+919811745497">+91 98117 45497</a>
             <span>Monday to Saturday, 10am to 7pm</span>
             <a href="help.html#contact">All contact options</a>
           </div>
